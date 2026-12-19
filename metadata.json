@@ -1,0 +1,6 @@
+{
+  "name": "Metaiske Referral — Kwik Trade",
+  "description": "Independent referral landing page with direct signup link and risk disclosures for Kwik Trade.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
